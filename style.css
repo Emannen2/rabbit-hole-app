@@ -1,6 +1,6 @@
 :root{color-scheme:dark;--bg:#06070b;--raise:#0f131c;--line:#232938;--text:#eceef5;--dim:#a9b0c3;--blue:#7faaff;--amber:#ffb547;
 --serif:"New York",ui-serif,"Iowan Old Style",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html,body{overflow-x:clip}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 var(--sans)}
 a{color:var(--blue);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
 header,main,footer{max-width:1080px;margin:auto;padding:0 clamp(18px,5vw,48px)}
